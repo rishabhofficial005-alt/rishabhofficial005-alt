@@ -17,7 +17,8 @@
 
 ---
 
-###  About Me
+### 👨‍💻 About Me
+
 
 Computer Science undergraduate passionate about building
 AI-powered applications, end-to-end machine learning systems,
@@ -31,7 +32,7 @@ Machine Learning and Data Analytics.
 
 ---
 
-### `$ Technical Skills`
+### ⚡ Technical Skills
 
 #### Languages
 
@@ -68,8 +69,7 @@ Machine Learning and Data Analytics.
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white)
 
 ---
-
-### `$ Featured Projects`
+### 🚀 Featured Projects
 
 | Project | Description | Stack |
 |---|---|---|
@@ -80,8 +80,7 @@ Machine Learning and Data Analytics.
 | [DSA & SQL](https://github.com/rishabhofficial005-alt/DSA-SQL) | Data structures, algorithms and SQL practice | Java, SQL |
 
 ---
-
-### `$ Highlights`
+### ✨ Highlights
 
 - Building end-to-end machine learning applications.
 - Developing REST APIs and AI-powered backend services.
@@ -91,7 +90,7 @@ Machine Learning and Data Analytics.
 
 ---
 
-### `$Connect With Me`
+### 🌐 Connect With Me
 
 <!-- Paste your existing LinkedIn, Instagram and Email links here -->
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rishabhsingh_005) 
