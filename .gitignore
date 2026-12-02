@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+source-photo.jpg
+source-prepped.png
+README-backup.md
