@@ -9,7 +9,7 @@
 
 <img src="./assets/contrib-heatmap.svg" width="100%" alt="GitHub contribution calendar"/>
 
-<h3><code>rishabh@github ~ $ whoami</code></h3>
+<h3><code>rishabh@github Who Am I ~ </code></h3>
 
 <img src="./assets/profile-whoami.svg" width="900" alt="Developer Profile"/>
 
@@ -17,7 +17,7 @@
 
 ---
 
-### `$ cat about_me.txt`
+###  About Me
 
 Computer Science undergraduate passionate about building
 AI-powered applications, end-to-end machine learning systems,
@@ -31,7 +31,7 @@ Machine Learning and Data Analytics.
 
 ---
 
-### `$ ls tech_stack/`
+### `$ Technical Skills`
 
 #### Languages
 
@@ -69,7 +69,7 @@ Machine Learning and Data Analytics.
 
 ---
 
-### `$ ls featured_projects/`
+### `$ Featured Projects`
 
 | Project | Description | Stack |
 |---|---|---|
@@ -81,7 +81,7 @@ Machine Learning and Data Analytics.
 
 ---
 
-### `$ cat highlights.txt`
+### `$ Highlights`
 
 - Building end-to-end machine learning applications.
 - Developing REST APIs and AI-powered backend services.
@@ -91,7 +91,7 @@ Machine Learning and Data Analytics.
 
 ---
 
-### `$ cat contact.txt`
+### `$Connect With Me`
 
 <!-- Paste your existing LinkedIn, Instagram and Email links here -->
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rishabhsingh_005) 
