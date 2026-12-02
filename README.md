@@ -1,70 +1,117 @@
-<h1 align="center">Hi 👋, I'm Rishabh Singh</h1>
-<h3 align="center">Aspiring Software Engineer | Machine Learning Enthusiast</h3>
+
+<div align="center">
+
+# Rishabh Singh
+
+`AI Engineering | Machine Learning | Data Analytics`
+
+<h3><code>rishabh@github ~ $ ./contributions.sh</code></h3>
+
+<img src="./assets/contrib-heatmap.svg" width="100%" alt="GitHub contribution calendar"/>
+
+<h3><code>rishabh@github ~ $ whoami</code></h3>
+
+<table>
+<tr>
+<td width="45%" valign="top">
+<img src="./assets/portrait-ascii.svg" width="100%" alt="ASCII Portrait"/>
+</td>
+<td width="55%" valign="top">
+<img src="./assets/info-card.svg" width="100%" alt="Developer Information"/>
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
-# 💫 About Me:
-Computer Science undergraduate with a focus on Machine Learning and backend development. Passionate about building scalable, real-world solutions through clean and efficient code.
+### `$ cat about_me.txt`
 
-Experienced in developing end-to-end ML systems with practical deployment, including REST APIs and interactive dashboards. Proficient in Python, with a focus on performance optimization and problem-solving.
+Computer Science undergraduate passionate about building
+AI-powered applications, end-to-end machine learning systems,
+scalable backend services and data-driven solutions.
 
-Actively seeking opportunities to apply my skills in software engineering and machine learning to solve impactful problems.
+Currently exploring Generative AI, Large Language Models,
+AI Agents and production-ready ML applications.
 
----
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rishabhsingh_005) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rishabh-singh-0b2a062a8) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rishabhofficial005@gmail.com)
+Open to internships and full-time opportunities in AI Engineering,
+Machine Learning and Data Analytics.
 
 ---
 
-# 💻 Tech Stack:
+### `$ ls tech_stack/`
 
-### 🚀 Languages & Core
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+#### Languages
 
-### 🧠 Machine Learning & Data
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) 
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white)
 
-### ⚙️ Backend & Deployment
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) 
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) 
+#### AI / Machine Learning
 
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
-### 📊 Data Visualization & Tools
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) 
-![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+#### Backend & Deployment
 
-### 🗄️ Database
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
----
+#### Databases & Analytics
 
-## 📊 GitHub Stats:
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white)
 
-![](https://github-readme-stats.vercel.app/api?username=rishabhofficial005-alt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400)
+#### Developer Tools
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=rishabhofficial005-alt&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rishabhofficial005-alt&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400)
-
----
-
-### 🔝 Top Contributed Repositories
-
-![](https://github-contributor-stats.vercel.app/api?username=rishabhofficial005-alt&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white)
 
 ---
 
-## ✨ Highlights:
-- 🚀 Built and deployed end-to-end ML systems  
-- ⚡ Strong focus on scalability and performance  
-- 🎯 Preparing for Software Engineering & ML roles  
+### `$ ls featured_projects/`
+
+| Project | Description | Stack |
+|---|---|---|
+| [VerdantAI](https://github.com/rishabhofficial005-alt/plant-Disease-Verdant-AI) | AI-powered plant disease diagnosis | PyTorch, FastAPI, Streamlit |
+| [Loan Default Analysis](https://github.com/rishabhofficial005-alt/Loan-Default-Analysis) | Loan portfolio and risk analysis | SQL, Power BI |
+| [Global Data Center Analytics](https://github.com/rishabhofficial005-alt/Global-data-center-analytics-sql) | Global electricity and water consumption analysis | SQL, CTEs, Window Functions |
+| [Retail Sales Dashboard](https://github.com/rishabhofficial005-alt/Retail-Sales-Performance-Dashboard) | Business performance and sales analytics | Power BI |
+| [DSA & SQL](https://github.com/rishabhofficial005-alt/DSA-SQL) | Data structures, algorithms and SQL practice | Java, SQL |
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=rishabhofficial005-alt&icon=0&color=6)](https://visitcount.itsvg.in)
+### `$ cat highlights.txt`
+
+- Building end-to-end machine learning applications.
+- Developing REST APIs and AI-powered backend services.
+- Solving business problems using SQL and data visualization.
+- Exploring LLMs, Generative AI and AI Agents.
+- Consistently practicing Data Structures and Algorithms.
+
+---
+
+### `$ cat contact.txt`
+
+<!-- Paste your existing LinkedIn, Instagram and Email links here -->
+
+---
+
+<div align="center">
+
+<code>rishabh@github ~ $ exit</code>
+
+<br/>
+
+<i>Always learning. Always building.</i>
+
+</div>
