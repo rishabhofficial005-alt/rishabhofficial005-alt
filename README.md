@@ -5,7 +5,7 @@
 
 `AI Engineering | Machine Learning | Data Analytics`
 
-<h3><code>rishabh@github ~ $ ./contributions.sh</code></h3>
+
 
 <img src="./assets/contrib-heatmap.svg" width="100%" alt="GitHub contribution calendar"/>
 
@@ -94,6 +94,9 @@ Machine Learning and Data Analytics.
 ### `$ cat contact.txt`
 
 <!-- Paste your existing LinkedIn, Instagram and Email links here -->
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rishabhsingh_005) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rishabh-singh-0b2a062a8) 
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rishabhofficial005@gmail.com)
 
 ---
 
