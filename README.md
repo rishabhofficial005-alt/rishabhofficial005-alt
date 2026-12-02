@@ -11,16 +11,7 @@
 
 <h3><code>rishabh@github ~ $ whoami</code></h3>
 
-<table>
-<tr>
-<td width="45%" valign="top">
-<img src="./assets/portrait-ascii.svg" width="100%" alt="ASCII Portrait"/>
-</td>
-<td width="55%" valign="top">
-<img src="./assets/info-card.svg" width="100%" alt="Developer Information"/>
-</td>
-</tr>
-</table>
+<img src="./assets/profile-whoami.svg" width="900" alt="Developer Profile"/>
 
 </div>
 
