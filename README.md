@@ -1,110 +1,87 @@
-
 <div align="center">
 
 # Rishabh Singh
 
-`AI Engineering | Machine Learning | Data Analytics`
+### Machine Learning · AI Engineering · Data Analytics
 
+Final-year B.Tech CSE student building ML applications end to end, from data and models to APIs and dashboards.
 
-
-<img src="./assets/contrib-heatmap.svg" width="100%" alt="GitHub contribution calendar"/>
-
-<h3><code>rishabh@github Who Am I ~ </code></h3>
-
-<img src="./assets/profile-whoami.svg" width="900" alt="Developer Profile"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-334155?style=flat-square)](https://linkedin.com/in/rishabh-singh-0b2a062a8)
+[![Email](https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:rishabhofficial005@gmail.com)
+<!-- Optional: add Resume / Portfolio badges here -->
 
 </div>
 
----
+## About
 
-### 👨‍💻 About Me
+- **Education:** B.Tech Computer Science, KIIT University (graduating 2027) · CGPA 8.68
+- **Focus:** Computer vision with transfer learning, ML APIs, and SQL / Power BI analytics
+- **Exploring:** LLMs, generative AI and AI agents
+- **Open to:** Internships and full-time roles in AI Engineering, Machine Learning and Data Analytics
 
+## Tech Stack
 
-Computer Science undergraduate passionate about building
-AI-powered applications, end-to-end machine learning systems,
-scalable backend services and data-driven solutions.
+| Area | Tools |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-334155?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square) |
+| **ML / AI** | ![PyTorch](https://img.shields.io/badge/PyTorch-334155?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-334155?style=flat-square&logo=scikitlearn&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-334155?style=flat-square&logo=langchain&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-334155?style=flat-square&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-334155?style=flat-square&logo=pandas&logoColor=white) |
+| **Backend & Apps** | ![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-334155?style=flat-square&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-334155?style=flat-square&logo=streamlit&logoColor=white) |
+| **Data & BI** | ![MySQL](https://img.shields.io/badge/MySQL-334155?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-334155?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI_%2F_DAX-334155?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-334155?style=flat-square) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-334155?style=flat-square) |
 
-Currently exploring Generative AI, Large Language Models,
-AI Agents and production-ready ML applications.
+## Featured Projects
 
-Open to internships and full-time opportunities in AI Engineering,
-Machine Learning and Data Analytics.
+### AutoGuard AI · Vehicle damage detection
+A computer vision system that detects vehicle damage from images, served through an API with a web interface.
+- ResNet-50 transfer learning, **80.7% validation accuracy**
+- FastAPI inference backend and Streamlit front end
 
----
+`PyTorch` `ResNet-50` `FastAPI` `Streamlit`
+<!-- Add: [Repository](AUTOGUARD_REPO_URL) -->
 
-### ⚡ Technical Skills
+### [VerdantAI](https://github.com/rishabhofficial005-alt/plant-Disease-Verdant-AI) · Plant disease diagnosis
+A team project that diagnoses plant diseases from images using EfficientNet-B0.
+<!-- Add one line: what YOU built in this team project -->
 
-#### Languages
+`PyTorch` `EfficientNet-B0` `FastAPI` `Streamlit`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white)
+### [Loan Default Analysis](https://github.com/rishabhofficial005-alt/Loan-Default-Analysis) · Portfolio risk
+Analysis of **255K+ loan records** (11.6% default rate) in an interactive dashboard for examining credit risk.
 
-#### AI / Machine Learning
+`SQL Server` `Power BI`
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+### [Global Data Center Analytics](https://github.com/rishabhofficial005-alt/Global-data-center-analytics-sql) · Resource consumption
+SQL study of data center electricity and water use, with Pareto analysis and anomaly detection.
 
-#### Backend & Deployment
+`SQL` `CTEs` `Window Functions`
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+### [Retail Sales Dashboard](https://github.com/rishabhofficial005-alt/Retail-Sales-Performance-Dashboard) · Sales performance
+Dashboard covering **₹12.9 Cr revenue** across 3,510 transactions, built on a star-schema model.
 
-#### Databases & Analytics
+`Power BI` `DAX`
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white)
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
-#### Developer Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white)
-
----
-### 🚀 Featured Projects
-
-| Project | Description | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| [VerdantAI](https://github.com/rishabhofficial005-alt/plant-Disease-Verdant-AI) | AI-powered plant disease diagnosis | PyTorch, FastAPI, Streamlit |
-| [Loan Default Analysis](https://github.com/rishabhofficial005-alt/Loan-Default-Analysis) | Loan portfolio and risk analysis | SQL, Power BI |
-| [Global Data Center Analytics](https://github.com/rishabhofficial005-alt/Global-data-center-analytics-sql) | Global electricity and water consumption analysis | SQL, CTEs, Window Functions |
-| [Retail Sales Dashboard](https://github.com/rishabhofficial005-alt/Retail-Sales-Performance-Dashboard) | Business performance and sales analytics | Power BI |
+| NYC Airbnb Room Type Predictor | Classifies room type across 48,895 listings (85.7% accuracy, 75.8% macro F1); deployed on Render | Random Forest, FastAPI |
+| Netflix Movie Recommender | Content-based recommendations using cosine similarity | TF-IDF, FastAPI, TMDB API |
+| Customer Shopping Behaviour Analytics | Data pipeline from raw records to dashboard | Python, PostgreSQL, Power BI |
 | [DSA & SQL](https://github.com/rishabhofficial005-alt/DSA-SQL) | Data structures, algorithms and SQL practice | Java, SQL |
 
----
-### ✨ Highlights
+</details>
 
-- Building end-to-end machine learning applications.
-- Developing REST APIs and AI-powered backend services.
-- Solving business problems using SQL and data visualization.
-- Exploring LLMs, Generative AI and AI Agents.
-- Consistently practicing Data Structures and Algorithms.
-
----
-
-### 🌐 Connect With Me
-
-<!-- Paste your existing LinkedIn, Instagram and Email links here -->
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rishabhsingh_005) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rishabh-singh-0b2a062a8) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rishabhofficial005@gmail.com)
-
----
+## GitHub Activity
 
 <div align="center">
 
-<code>rishabh@github ~ $ exit</code>
-
-<br/>
-
-<i>Always learning. Always building.</i>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+  <img height="165" src="./profile/stats.svg" alt="GitHub statistics">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/langs-dark.svg">
+  <img height="165" src="./profile/langs.svg" alt="Most used languages">
+</picture>
